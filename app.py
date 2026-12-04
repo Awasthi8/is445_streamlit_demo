@@ -62,7 +62,7 @@ st.write("Coffee ratings tell us about quality, but not how much is produced. Th
 st.components.v1.iframe("https://ourworldindata.org/grapher/coffee-bean-production?tab=map&time=2018", height=430)
 st.write("Source: [Our World in Data, using FAO data — Coffee production](https://ourworldindata.org/grapher/coffee-bean-production)")
 
-    st.header("How Much Coffee Is Grown per Hectare?")
+st.header("How Much Coffee Is Grown per Hectare?")
 st.write("Yield = # coffee grows in a given area of land. This map adds another view of coffee production. Growing more coffee does not = better coffee.")
 st.components.v1.iframe("https://ourworldindata.org/grapher/coffee-yields?tab=map&time=2018", height=430)
 st.write("Source: [Our World in Data, using FAO data — Coffee yields](https://ourworldindata.org/grapher/coffee-yields)")
