@@ -80,5 +80,5 @@ Finally, the diagram of the yield represents the amount of produced coffee in he
 """)
 
 st.header("Data Sources")
-st.write("[Coffee Ratings CSV](https://github.com/rfordatascience/tidytuesday/blob/2e9bd5a67e09b14d01f616b00f7f7e0931515d24/data/2020/2020-07-07/readme.md)")
+st.write("Coffee Ratings CSV: https://github.com/rfordatascience/tidytuesday/blob/2e9bd5a67e09b14d01f616b00f7f7e0931515d24/data/2020/2020-07-07/readme.md")
 st.write("Coffee ratings: Coffee Quality Institute, curated by James LeDoux and shared through TidyTuesday. Production & yield charts: FAO data through Our World in Data.")
