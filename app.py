@@ -70,6 +70,15 @@ st.write("Source: [Our World in Data, using FAO data — Coffee yields](https://
 st.header("What Does This Tell Us?")
 st.write("The 3 charts give deeper dive and more info into coffee: quality, production, and yield/effeciency. They give a better idea/picture of where coffee comes from.")
 
+st.header("Overall Summary")
+st.write("""
+To summarize everything that I have said since the beginning, the whole work is dedicated to the analysis of the quality of coffee worldwide. The first two graphs show the rating of coffee depending on the country and processing type. Also it shows the relationship between aroma, flavor and total score of the product. Selecting different samples we can see how ratings change.
+
+The mnext diagram deals with the amount of produced coffee. It makes the whole picture more complete, as the high level of the production doesn't necessarily indicate the quality of the product. Some countries produce a lot of coffee and some less. Also production doesn't equal quality.
+
+Finally, the diagram of the yield represents the amount of produced coffee in hectares. We can judge about the efficiency of different countries in terms of coffee production. In general, the analysis proves that these three notions are quite different and should be considered separately.
+""")
+
 st.header("Data Sources")
 st.write("[Coffee Ratings CSV](https://github.com/rfordatascience/tidytuesday/blob/2e9bd5a67e09b14d01f616b00f7f7e0931515d24/data/2020/2020-07-07/readme.md)")
 st.write("Coffee ratings: Coffee Quality Institute, curated by James LeDoux and shared through TidyTuesday. Production & yield charts: FAO data through Our World in Data.")
